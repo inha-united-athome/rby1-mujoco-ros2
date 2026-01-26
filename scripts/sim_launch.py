@@ -261,7 +261,7 @@ class MujocoRosNode(Node):
         qz = (m[1,0] - m[0,1]) / (4*qw)
         return np.array([qw, qx, qy, qz])
 
-@hydra.main(config_path="../config", config_name="cfg_rby1", version_base=None)
+@hydra.main(config_path="../config", config_name="cfg_rby1_base", version_base=None)
 def main(cfg):
     rclpy.init()
 
