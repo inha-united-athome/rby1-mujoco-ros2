@@ -1,0 +1,14 @@
+<mujoco model="mustard_bottle">
+  <asset>
+    <texture type="2d" name="mustard_bottle" file="./mesh/ycb/06_mustard_bottle.png"/>
+    <material name="mustard_0" texture="mustard_bottle" specular="1.0" shininess="0.3" />
+    <mesh file="./mesh/ycb/06_mustard_bottle.obj" scale="0.6 0.6 0.6"/>
+  </asset>
+  <worldbody>
+    <body name="mustard_0" pos="0.5 8.0 1.5" euler="0 0 0">
+      <joint name="mustard_joint0" type="free"/>
+      <geom material="mustard_0" mesh="06_mustard_bottle" class="visual"/>
+      <geom mesh="06_mustard_bottle" class="collision"/>
+    </body>
+  </worldbody>
+</mujoco>
