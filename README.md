@@ -1,5 +1,5 @@
 # 🤖 RB-Y1 MuJoCo Simulation with ROS2
-This repository provides MuJoCo-based simulation environments for the [Rainbow Robotics RB-Y1](https://www.rainbow-robotics.com/rby1) robot with ROS2 integration. It includes simulation environments configured for basic keyboard teleoperation and mobile manipulation tasks.
+This repository provides MuJoCo-based simulation environments for the [Rainbow Robotics RB-Y1](https://rainbow-robotics.com/en/products/rb-y1/) robot with ROS2 integration. It includes simulation environments configured for basic keyboard teleoperation and mobile manipulation tasks.
 
 This project has been tested and is supported on the following environments and software versions:
 * Ubuntu 22.04
@@ -76,3 +76,7 @@ This project is built upon the following frameworks and resources:
 - [Nav2](https://docs.nav2.org/)
 - [YCB Benchmarks - Object and Model Set](https://www.ycbbenchmarks.com/)
 - [SPOTS: Stable Placement of Objects with Reasoning in Semi-Autonomous Teleoperation Systems](https://github.com/joonhyung-lee/spots)
+
+## 📄 License
+Code in this repository is released under the [Apache License 2.0](LICENSE).
+The RB-Y1 model is adapted from [rby1-sdk](https://github.com/RainbowRobotics/rby1-sdk) (Apache-2.0); object and scene models in `models/mujoco/obj_assets/` come from the sources listed in Acknowledgements and keep their original licenses.
